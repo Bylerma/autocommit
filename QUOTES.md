@@ -3449,3 +3449,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-28)
 > "Our greatest strength lies in the gentleness and tenderness of our heart."
 > — *Rumi*
+
+### Quote of the Day (2026-11-29)
+> "Your body is sacred. You're far more precious than diamonds and pearls, and you should be covered too."
+> — *Muhammad Ali*

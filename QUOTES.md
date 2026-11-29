@@ -3457,3 +3457,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-29)
 > "Unbelievable, Yet, What Else Could It Be?"
 > — *Jim Courier*
+
+### Quote of the Day (2026-11-29)
+> "When I Look Into The Future, It'S So Bright It Burns My Eyes."
+> — *Oprah Winfrey*

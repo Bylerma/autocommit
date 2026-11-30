@@ -3485,3 +3485,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-30)
 > "I Like To Listen. I Have Learned A Great Deal From Listening Carefully. Most People Never Listen."
 > — *Ernest Hemingway*
+
+### Quote of the Day (2026-11-30)
+> "To maintain nice relation with the people is half of intelligence, nice questioning is half of knowledge, and nice domestic arrangements is half of the management of livelihood."
+> — *Ali ibn Abi Talib (R.A)*

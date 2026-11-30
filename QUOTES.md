@@ -3473,3 +3473,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-29)
 > "We Are What We Believe We Are."
 > — *C. S. Lewis*
+
+### Quote of the Day (2026-11-30)
+> "Chains Of Habit Are Too Light To Be Felt Until They Are Too Heavy To Be Broken."
+> — *Warren Buffett*

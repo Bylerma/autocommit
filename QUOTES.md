@@ -3489,3 +3489,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-30)
 > "To maintain nice relation with the people is half of intelligence, nice questioning is half of knowledge, and nice domestic arrangements is half of the management of livelihood."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-11-30)
+> "Let go of your mind and then be mindful. Close your ears and listen!"
+> — *Rumi*

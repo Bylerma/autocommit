@@ -3493,3 +3493,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-30)
 > "Let go of your mind and then be mindful. Close your ears and listen!"
 > — *Rumi*
+
+### Quote of the Day (2026-11-30)
+> "Let not your love become attachment, nor your hate become destruction."
+> — *Umar ibn Al-Khattāb (R.A)*

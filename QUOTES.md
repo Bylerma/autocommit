@@ -3477,3 +3477,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-30)
 > "Chains Of Habit Are Too Light To Be Felt Until They Are Too Heavy To Be Broken."
 > — *Warren Buffett*
+
+### Quote of the Day (2026-11-30)
+> "We Make Up Horrors To Help Us Cope With The Real Ones."
+> — *Stephen King*

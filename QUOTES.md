@@ -3481,3 +3481,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-30)
 > "We Make Up Horrors To Help Us Cope With The Real Ones."
 > — *Stephen King*
+
+### Quote of the Day (2026-11-30)
+> "I Like To Listen. I Have Learned A Great Deal From Listening Carefully. Most People Never Listen."
+> — *Ernest Hemingway*

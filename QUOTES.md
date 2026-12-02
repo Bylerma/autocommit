@@ -3501,3 +3501,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-02)
 > "In your light I learn how to love. In your beauty, how to make poems. You dance inside my chest where no-one sees you, but sometimes I do, and that sight becomes this art."
 > — *Rumi*
+
+### Quote of the Day (2026-12-02)
+> "I have been a seeker and I still am, but I stopped asking the books and the stars. I started listening to the teaching of my Soul."
+> — *Rumi*

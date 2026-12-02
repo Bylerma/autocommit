@@ -3497,3 +3497,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-11-30)
 > "Let not your love become attachment, nor your hate become destruction."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-02)
+> "In your light I learn how to love. In your beauty, how to make poems. You dance inside my chest where no-one sees you, but sometimes I do, and that sight becomes this art."
+> — *Rumi*

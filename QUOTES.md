@@ -3505,3 +3505,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-02)
 > "I have been a seeker and I still am, but I stopped asking the books and the stars. I started listening to the teaching of my Soul."
 > — *Rumi*
+
+### Quote of the Day (2026-12-02)
+> "If a sheep dies on the shore of the Euphrates I fear lest Allah ask me to account for it on the Day of Resurrection."
+> — *Umar ibn Al-Khattāb (R.A)*

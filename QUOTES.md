@@ -3513,3 +3513,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-03)
 > "What hurts you, blesses you. Darkness is your candle."
 > — *Rumi*
+
+### Quote of the Day (2026-12-03)
+> "Give Me Six Hours To Chop Down A Tree And I Will Spend The First Four Sharpening The Axe."
+> — *Abraham Lincoln*

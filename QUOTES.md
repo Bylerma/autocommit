@@ -3509,3 +3509,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-02)
 > "If a sheep dies on the shore of the Euphrates I fear lest Allah ask me to account for it on the Day of Resurrection."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-03)
+> "What hurts you, blesses you. Darkness is your candle."
+> — *Rumi*

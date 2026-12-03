@@ -3517,3 +3517,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-03)
 > "Give Me Six Hours To Chop Down A Tree And I Will Spend The First Four Sharpening The Axe."
 > — *Abraham Lincoln*
+
+### Quote of the Day (2026-12-03)
+> "Courage Is What It Takes To Stand Up And Speak; Courage Is Also What It Takes To Sit Down And Listen."
+> — *Winston Churchill*

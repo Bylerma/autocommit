@@ -3525,3 +3525,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-04)
 > "Only last week I murdered a rock, injured a stone and hospitalized a brick."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-04)
+> "There's nothing stressful about turning 50 except people reminding you about it."
+> — *Muhammad Ali*

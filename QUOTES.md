@@ -3529,3 +3529,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-04)
 > "There's nothing stressful about turning 50 except people reminding you about it."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-04)
+> "Drink! For You Know Not Whence You Came Nor Why: Drink! For You Know Not Why You Go, Nor Where."
+> — *Omar Khayyam*

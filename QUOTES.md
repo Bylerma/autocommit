@@ -3533,3 +3533,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-04)
 > "Drink! For You Know Not Whence You Came Nor Why: Drink! For You Know Not Why You Go, Nor Where."
 > — *Omar Khayyam*
+
+### Quote of the Day (2026-12-05)
+> "I Feel The Same Way About Disco As I Do About Herpes."
+> — *Hunter S. Thompson*

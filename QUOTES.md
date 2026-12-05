@@ -3545,3 +3545,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-05)
 > "Where The Spirit Does Not Work With The Hand, There Is No Art."
 > — *Leonardo Da Vinci*
+
+### Quote of the Day (2026-12-05)
+> "Sometimes the people with the worst past, create the best future."
+> — *Umar ibn Al-Khattāb (R.A)*

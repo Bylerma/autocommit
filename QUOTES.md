@@ -3553,3 +3553,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-05)
 > "A Good Head And A Good Heart Are Always A Formidable Combination."
 > — *Nelson Mandela*
+
+### Quote of the Day (2026-12-05)
+> "It Is The Supreme Art Of The Teacher To Awaken Joy In Creative Expression And Knowledge."
+> — *Albert Einstein*

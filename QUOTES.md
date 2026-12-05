@@ -3549,3 +3549,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-05)
 > "Sometimes the people with the worst past, create the best future."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-05)
+> "A Good Head And A Good Heart Are Always A Formidable Combination."
+> — *Nelson Mandela*

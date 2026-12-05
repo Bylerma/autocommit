@@ -3537,3 +3537,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-05)
 > "I Feel The Same Way About Disco As I Do About Herpes."
 > — *Hunter S. Thompson*
+
+### Quote of the Day (2026-12-05)
+> "There are three signs of a knowledgeable person: knowledge, forbearance and silence."
+> — *Ali ibn Abi Talib (R.A)*

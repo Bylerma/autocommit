@@ -3541,3 +3541,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-05)
 > "There are three signs of a knowledgeable person: knowledge, forbearance and silence."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-05)
+> "Where The Spirit Does Not Work With The Hand, There Is No Art."
+> — *Leonardo Da Vinci*

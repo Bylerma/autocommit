@@ -3565,3 +3565,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-06)
 > "There Are No Moral Phenomena At All, But Only A Moral Interpretation Of Phenomena."
 > — *Friedrich Nietzsche*
+
+### Quote of the Day (2026-12-06)
+> "Most Folks Are As Happy As They Make Up Their Minds To Be."
+> — *Abraham Lincoln*

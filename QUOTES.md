@@ -3569,3 +3569,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-06)
 > "Most Folks Are As Happy As They Make Up Their Minds To Be."
 > — *Abraham Lincoln*
+
+### Quote of the Day (2026-12-06)
+> "It Is Always Consoling To Think Of Suicide: In That Way One Gets Through Many A Bad Night."
+> — *Friedrich Nietzsche*

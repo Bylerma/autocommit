@@ -3577,3 +3577,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-06)
 > "Death is the easiest of all things after it, and the hardest of all things before it."
 > — *Abu Bakr (R.A)*
+
+### Quote of the Day (2026-12-06)
+> "My Religion Is Very Simple. My Religion Is Kindness."
+> — *Dalai Lama*

@@ -3573,3 +3573,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-06)
 > "It Is Always Consoling To Think Of Suicide: In That Way One Gets Through Many A Bad Night."
 > — *Friedrich Nietzsche*
+
+### Quote of the Day (2026-12-06)
+> "Death is the easiest of all things after it, and the hardest of all things before it."
+> — *Abu Bakr (R.A)*

@@ -3561,3 +3561,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-06)
 > "One Of The Greatest Discoveries A Man Makes, One Of His Great Surprises, Is To Find He Can Do What He Was Afraid He Couldn'T Do."
 > — *Henry Ford*
+
+### Quote of the Day (2026-12-06)
+> "There Are No Moral Phenomena At All, But Only A Moral Interpretation Of Phenomena."
+> — *Friedrich Nietzsche*

@@ -3581,3 +3581,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-06)
 > "My Religion Is Very Simple. My Religion Is Kindness."
 > — *Dalai Lama*
+
+### Quote of the Day (2026-12-07)
+> "It is a matter of shame that in the morning the birds should be awake earlier than you."
+> — *Abu Bakr (R.A)*

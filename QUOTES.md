@@ -3589,3 +3589,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-07)
 > "You were born with potential. You were born with goodness and trust. You were born with ideals and dreams. You were born with greatness. You were born with wings. You are not meant for crawling, so don't. You have wings. Learn to use them and fly."
 > — *Rumi*
+
+### Quote of the Day (2026-12-07)
+> "The Cautious Seldom Err."
+> — *Confucius*

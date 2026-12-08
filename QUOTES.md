@@ -3609,3 +3609,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-08)
 > "Oh writer! An Angel watches over all you write. Make your writing meaningful for it will eventually return to you and you will be questioned about what you wrote."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-08)
+> "Prejudice comes from being in the dark; sunlight disinfects it."
+> — *Muhammad Ali*

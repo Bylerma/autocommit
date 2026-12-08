@@ -3605,3 +3605,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-07)
 > "There Is No Labor A Person Does That Is Undignified; If They Do It Right."
 > — *Bill Cosby*
+
+### Quote of the Day (2026-12-08)
+> "Oh writer! An Angel watches over all you write. Make your writing meaningful for it will eventually return to you and you will be questioned about what you wrote."
+> — *Ali ibn Abi Talib (R.A)*

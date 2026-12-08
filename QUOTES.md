@@ -3613,3 +3613,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-08)
 > "Prejudice comes from being in the dark; sunlight disinfects it."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-08)
+> "One Believes Others Will Do What He Will Do To Himself."
+> — *Victor Hugo*

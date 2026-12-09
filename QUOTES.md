@@ -3621,3 +3621,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-09)
 > "How Hard, How Bitter It Is To Become A Man!"
 > — *Albert Camus*
+
+### Quote of the Day (2026-12-09)
+> "Why are you so enchanted by this world, when a mine of gold lies within you?"
+> — *Rumi*

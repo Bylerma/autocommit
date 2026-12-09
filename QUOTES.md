@@ -3629,3 +3629,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-09)
 > "If A Man Could Have Half Of His Wishes, He Would Double His Troubles."
 > — *Benjamin Franklin*
+
+### Quote of the Day (2026-12-09)
+> "Don't forget your own self while preaching to others."
+> — *Umar ibn Al-Khattāb (R.A)*

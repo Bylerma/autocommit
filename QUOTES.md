@@ -3637,3 +3637,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-09)
 > "Be like a tree and let the dead leaves drop."
 > — *Rumi*
+
+### Quote of the Day (2026-12-09)
+> "I Don'T Know The Key To Success, But The Key To Failure Is Trying To Please Everybody."
+> — *Bill Cosby*

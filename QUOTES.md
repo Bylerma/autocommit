@@ -3633,3 +3633,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-09)
 > "Don't forget your own self while preaching to others."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-09)
+> "Be like a tree and let the dead leaves drop."
+> — *Rumi*

@@ -3617,3 +3617,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-08)
 > "One Believes Others Will Do What He Will Do To Himself."
 > — *Victor Hugo*
+
+### Quote of the Day (2026-12-09)
+> "How Hard, How Bitter It Is To Become A Man!"
+> — *Albert Camus*

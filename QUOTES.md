@@ -3625,3 +3625,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-09)
 > "Why are you so enchanted by this world, when a mine of gold lies within you?"
 > — *Rumi*
+
+### Quote of the Day (2026-12-09)
+> "If A Man Could Have Half Of His Wishes, He Would Double His Troubles."
+> — *Benjamin Franklin*

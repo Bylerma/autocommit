@@ -3641,3 +3641,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-09)
 > "I Don'T Know The Key To Success, But The Key To Failure Is Trying To Please Everybody."
 > — *Bill Cosby*
+
+### Quote of the Day (2026-12-11)
+> "Sit with those who constantly repent, for they have the softest hearts."
+> — *Umar ibn Al-Khattāb (R.A)*

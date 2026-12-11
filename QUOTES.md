@@ -3649,3 +3649,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-11)
 > "Seek knowledge and teach it to people. Learn dignity and tranquillity, and be humble towards those from whom you learn knowledge and be humble towards those to whom you teach it, and do not be tyrannical scholar otherwise your knowledge cannot be established because of your tyranny."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-11)
+> "The vision of the eye is limited; the vision of the heart transcends all barriers of time and space."
+> — *Ali ibn Abi Talib (R.A)*

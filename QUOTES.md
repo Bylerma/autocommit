@@ -3653,3 +3653,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-11)
 > "The vision of the eye is limited; the vision of the heart transcends all barriers of time and space."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-12)
+> "I'Ve Learned That People Will Forget What You Said, People Will Forget What You Did, But People Will Never Forget How You Made Them Feel."
+> — *Maya Angelou*

@@ -3657,3 +3657,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-12)
 > "I'Ve Learned That People Will Forget What You Said, People Will Forget What You Did, But People Will Never Forget How You Made Them Feel."
 > — *Maya Angelou*
+
+### Quote of the Day (2026-12-12)
+> "Your Most Unhappy Customers Are Your Greatest Source Of Learning."
+> — *Bill Gates*

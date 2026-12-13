@@ -3673,3 +3673,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-13)
 > "At Twenty Years Of Age The Will Reigns; At Thirty, The Wit; And At Forty, The Judgment."
 > — *Benjamin Franklin*
+
+### Quote of the Day (2026-12-13)
+> "Asceticism is not that you should not own anything, but that nothing should own you."
+> — *Ali ibn Abi Talib (R.A)*

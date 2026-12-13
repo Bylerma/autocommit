@@ -3665,3 +3665,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-12)
 > "Intense Love Does Not Measure, It Just Gives."
 > — *Mother Teresa*
+
+### Quote of the Day (2026-12-13)
+> "A Man Who Is Good Enough To Shed His Blood For The Country Is Good Enough To Be Given A Square Deal Afterwards."
+> — *Theodore Roosevelt*

@@ -3677,3 +3677,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-13)
 > "Asceticism is not that you should not own anything, but that nothing should own you."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-14)
+> "We Must Believe That We Are Gifted For Something, And That This Thing, At Whatever Cost, Must Be Attained."
+> — *Marie Curie*

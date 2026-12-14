@@ -3693,3 +3693,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-14)
 > "Russia Is A Riddle Wrapped In A Mystery Inside An Enigma."
 > — *Winston Churchill*
+
+### Quote of the Day (2026-12-14)
+> "If my mind can conceive it, and my heart can believe it, then I can achieve it."
+> — *Muhammad Ali*

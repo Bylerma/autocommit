@@ -3685,3 +3685,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-14)
 > "One best book is equal to hundred good friends but one good friend is equal to a library."
 > — *Abdul Kalam*
+
+### Quote of the Day (2026-12-14)
+> "When wisdom reaches the acme of perfection, it will suppress the vicious instincts and injurious desires."
+> — *Ali ibn Abi Talib (R.A)*

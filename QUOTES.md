@@ -3681,3 +3681,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-14)
 > "We Must Believe That We Are Gifted For Something, And That This Thing, At Whatever Cost, Must Be Attained."
 > — *Marie Curie*
+
+### Quote of the Day (2026-12-14)
+> "One best book is equal to hundred good friends but one good friend is equal to a library."
+> — *Abdul Kalam*

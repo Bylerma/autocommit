@@ -3709,3 +3709,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-14)
 > "Some Are Born Great, Some Achieve Greatness, And Some Have Greatness Thrust Upon Them."
 > — *William Shakespeare*
+
+### Quote of the Day (2026-12-14)
+> "I Try To Build A Full Personality For Each Of Our Cartoon Characters - To Make Them Personalities."
+> — *Walt Disney*

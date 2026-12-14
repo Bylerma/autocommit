@@ -3697,3 +3697,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-14)
 > "If my mind can conceive it, and my heart can believe it, then I can achieve it."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-14)
+> "Be melting snow. Wash yourself of yourself."
+> — *Rumi*

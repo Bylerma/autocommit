@@ -4,17 +4,15 @@
 ### Visitor Counter: 924
 <!-- VISITOR_END -->
 
-This repository is automated using the [GitHub Auto-Commit Tool](https://github.com). It maintains an active commit streak on your profile via a scheduled GitHub Action.
+This repository is automated using **GitStreak**. It maintains an active commit streak on your GitHub profile via a scheduled GitHub Action.
 
-## Features Enabled:
-- **Visitor Counter**: Increments a counter inside this README daily.
+## Features Enabled
+- **Visitor Counter**: Increments a counter inside this README on each run.
 - **Random Commit**: Appends developer logs to `CHANGELOG.md`.
 - **Daily Quote**: Adds developer motivational quotes to `QUOTES.md`.
-- **Activity Stats**: Visualizes streak statistics and records daily actions inside `ACTIVITY.md`.
+- **Activity Stats**: Visualizes streak statistics and records runs inside `ACTIVITY.md`.
 
-## Setup Instructions
-1. Enable Actions read & write permissions in this repository: **Settings** → **Actions** → **General** → **Workflow permissions** → Check **"Read and write permissions"** and **Save**.
-2. Make sure the files are placed in:
-   - `.github/workflows/auto-commit.yml`
-   - `auto-commit.js`
-3. Trigger manually using the **Actions** tab on GitHub or wait for the scheduled cron run `0 9 * * *`.
+## Active Setup
+1. Workflow file: [`.github/workflows/main.yml`](.github/workflows/main.yml) (runs twice daily at `09:00` and `21:00` UTC, or manually via **Actions → Auto Commit Streak Keepalive → Run workflow**).
+2. Automation script: [`auto-commit.js`](auto-commit.js) (creates 3 commits per run attributed to `Bylerma <68643355+Bylerma@users.noreply.github.com>`).
+3. Repository permissions: **Settings → Actions → General → Workflow permissions → Read and write permissions** must remain enabled.

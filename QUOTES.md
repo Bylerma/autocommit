@@ -3717,3 +3717,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-15)
 > "Never Do Anything Against Conscience Even If The State Demands It."
 > — *Albert Einstein*
+
+### Quote of the Day (2026-12-15)
+> "While children are struggling to be unique, the world around them is trying all means to make them look like everybody else."
+> — *Abdul Kalam*

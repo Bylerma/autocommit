@@ -3713,3 +3713,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-14)
 > "I Try To Build A Full Personality For Each Of Our Cartoon Characters - To Make Them Personalities."
 > — *Walt Disney*
+
+### Quote of the Day (2026-12-15)
+> "Never Do Anything Against Conscience Even If The State Demands It."
+> — *Albert Einstein*

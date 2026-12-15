@@ -3721,3 +3721,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-15)
 > "While children are struggling to be unique, the world around them is trying all means to make them look like everybody else."
 > — *Abdul Kalam*
+
+### Quote of the Day (2026-12-15)
+> "If you want to shine like the sun, first burn like the sun."
+> — *Abdul Kalam*

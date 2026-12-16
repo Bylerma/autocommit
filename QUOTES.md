@@ -3725,3 +3725,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-15)
 > "If you want to shine like the sun, first burn like the sun."
 > — *Abdul Kalam*
+
+### Quote of the Day (2026-12-16)
+> "All Men'S Souls Are Immortal, But The Souls Of The Righteous Are Immortal And Divine."
+> — *Socrates*

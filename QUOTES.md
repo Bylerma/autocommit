@@ -3729,3 +3729,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-16)
 > "All Men'S Souls Are Immortal, But The Souls Of The Righteous Are Immortal And Divine."
 > — *Socrates*
+
+### Quote of the Day (2026-12-16)
+> "The World Is A Dangerous Place To Live; Not Because Of The People Who Are Evil, But Because Of The People Who Don'T Do Anything About It."
+> — *Albert Einstein*

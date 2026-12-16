@@ -2801,3 +2801,6 @@ All notable changes to this project will be documented in this file.
 
 ## [2026-12-16 03:58:05Z] - Auto Log
 - 📝 Secured api endpoint input validation constraints
+
+## [2026-12-16 03:58:06Z] - Auto Log
+- 🛠️ Added test coverage for core auth utilities

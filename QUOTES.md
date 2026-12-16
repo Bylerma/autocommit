@@ -3733,3 +3733,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-16)
 > "The World Is A Dangerous Place To Live; Not Because Of The People Who Are Evil, But Because Of The People Who Don'T Do Anything About It."
 > — *Albert Einstein*
+
+### Quote of the Day (2026-12-16)
+> "Those Who Dare To Fail Miserably Can Achieve Greatly."
+> — *John F. Kennedy*

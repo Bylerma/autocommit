@@ -3741,3 +3741,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-16)
 > "Do not share the knowledge with which you have been blessed with everyone in general, as you do with some people in particular; and know that there are some men in whom Allah, may He he glorified, has placed hidden secrets, which they are forbidden to reveal."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-16)
+> "To Give Thanks In Solitude Is Enough. Thanksgiving Has Wings And Goes Where It Must Go. Your Prayer Knows Much More About It Than You Do."
+> — *Victor Hugo*

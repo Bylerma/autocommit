@@ -3781,3 +3781,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-17)
 > "Let'S Pray That The Human Race Never Escapes From Earth To Spread Its Iniquity Elsewhere."
 > — *C. S. Lewis*
+
+### Quote of the Day (2026-12-17)
+> "Only the soul knows what love is."
+> — *Rumi*

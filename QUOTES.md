@@ -3753,3 +3753,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-17)
 > "There is no rest for the person who has envy, and there is no love for the person who has bad manners."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-17)
+> "Do not be an arrogant scholar, for scholarship cannot subsist with arrogance."
+> — *Umar ibn Al-Khattāb (R.A)*

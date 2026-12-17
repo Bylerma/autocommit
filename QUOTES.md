@@ -3769,3 +3769,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-17)
 > "No amount of guilt can change the past and no amount of worrying can change the future."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-17)
+> "God forbid, men should be jealous of knowledge as they are jealous of women."
+> — *Umar ibn Al-Khattāb (R.A)*

@@ -3761,3 +3761,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-17)
 > "How could they say that my religion, Islam was a 'race hate' religion after all the plunder and enslavement and domination of my people by white Christians in the name of white supremacy?"
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-17)
+> "It Is Very Dangerous To Have Your Self-Worth Riding On Your Results As An Athlete."
+> — *Jim Courier*

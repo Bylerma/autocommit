@@ -3773,3 +3773,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-17)
 > "God forbid, men should be jealous of knowledge as they are jealous of women."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-17)
+> "You Are Not Only Responsible For What You Say, But Also For What You Do Not Say."
+> — *Martin Luther*

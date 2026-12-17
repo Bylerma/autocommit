@@ -2831,3 +2831,6 @@ All notable changes to this project will be documented in this file.
 
 ## [2026-12-17 15:27:13Z] - Auto Log
 - 💚 Fixed race condition in async webhook handler
+
+## [2026-12-17 23:57:46Z] - Auto Log
+- 🔥 Added test coverage for core auth utilities

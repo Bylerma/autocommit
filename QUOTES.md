@@ -3749,3 +3749,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-16)
 > "Do not be deceived by a man's eloquence; rather whoever fulfils trusts and refrains from impugning people's honour is a real man."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-17)
+> "There is no rest for the person who has envy, and there is no love for the person who has bad manners."
+> — *Ali ibn Abi Talib (R.A)*

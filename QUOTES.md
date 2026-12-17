@@ -3757,3 +3757,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-17)
 > "Do not be an arrogant scholar, for scholarship cannot subsist with arrogance."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-17)
+> "How could they say that my religion, Islam was a 'race hate' religion after all the plunder and enslavement and domination of my people by white Christians in the name of white supremacy?"
+> — *Muhammad Ali*

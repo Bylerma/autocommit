@@ -3789,3 +3789,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-18)
 > "Be like a tree and let the dead leaves drop."
 > — *Rumi*
+
+### Quote of the Day (2026-12-18)
+> "I have been given the authority over you, and I am not the best of you. If I do well, help me; and if I do wrong, set me right. Sincere regard for truth."
+> — *Abu Bakr (R.A)*

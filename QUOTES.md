@@ -3801,3 +3801,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-18)
 > "I Do Not Need The Idea Of God To Explain The World I Live In."
 > — *Salman Rushdie*
+
+### Quote of the Day (2026-12-18)
+> "The death of a thousand worshipers is easier to bear than the death of a scholar who has knowledge of what Allah has permitted and forbidden."
+> — *Umar ibn Al-Khattāb (R.A)*

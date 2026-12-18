@@ -3793,3 +3793,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-18)
 > "I have been given the authority over you, and I am not the best of you. If I do well, help me; and if I do wrong, set me right. Sincere regard for truth."
 > — *Abu Bakr (R.A)*
+
+### Quote of the Day (2026-12-18)
+> "The death of a thousand worshipers is easier to bear than the death of a scholar who has knowledge of what Allah has permitted and forbidden."
+> — *Umar ibn Al-Khattāb (R.A)*

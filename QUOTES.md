@@ -3785,3 +3785,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-17)
 > "Only the soul knows what love is."
 > — *Rumi*
+
+### Quote of the Day (2026-12-18)
+> "Be like a tree and let the dead leaves drop."
+> — *Rumi*

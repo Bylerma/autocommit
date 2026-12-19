@@ -3829,3 +3829,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-19)
 > "Purify your eyes, and see the pure world. Your life will fill with radiant forms."
 > — *Rumi*
+
+### Quote of the Day (2026-12-19)
+> "I run on the road long before I dance under the lights."
+> — *Muhammad Ali*

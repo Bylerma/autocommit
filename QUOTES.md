@@ -3825,3 +3825,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-19)
 > "The wisest man is he who can account for his actions."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-19)
+> "Purify your eyes, and see the pure world. Your life will fill with radiant forms."
+> — *Rumi*

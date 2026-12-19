@@ -3821,3 +3821,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-19)
 > "Love Is A Fruit In Season At All Times, And Within Reach Of Every Hand."
 > — *Mother Teresa*
+
+### Quote of the Day (2026-12-19)
+> "The wisest man is he who can account for his actions."
+> — *Umar ibn Al-Khattāb (R.A)*

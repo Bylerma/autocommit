@@ -3845,3 +3845,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-20)
 > "I have lived on the lip of insanity, wanting to know reasons, knocking on a door. It opens. I've been knocking from the inside."
 > — *Rumi*
+
+### Quote of the Day (2026-12-20)
+> "Do not be an arrogant scholar, for scholarship cannot subsist with arrogance."
+> — *Umar ibn Al-Khattāb (R.A)*

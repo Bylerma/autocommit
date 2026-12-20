@@ -3837,3 +3837,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-20)
 > "When I am silent, I fall into the place where everything is music."
 > — *Rumi*
+
+### Quote of the Day (2026-12-20)
+> "The Past Is A Ghost, The Future A Dream, And All We Ever Have Is Now."
+> — *Bill Cosby*

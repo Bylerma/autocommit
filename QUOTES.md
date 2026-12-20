@@ -3841,3 +3841,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-20)
 > "The Past Is A Ghost, The Future A Dream, And All We Ever Have Is Now."
 > — *Bill Cosby*
+
+### Quote of the Day (2026-12-20)
+> "I have lived on the lip of insanity, wanting to know reasons, knocking on a door. It opens. I've been knocking from the inside."
+> — *Rumi*

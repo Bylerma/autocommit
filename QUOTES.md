@@ -3853,3 +3853,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-20)
 > "Only Two Things Are Infinite, The Universe And Human Stupidity, And I'M Not Sure About The Former."
 > — *Albert Einstein*
+
+### Quote of the Day (2026-12-20)
+> "The Bay of Bengal is hit frequently by cyclones. The months of November and May, in particular, are dangerous in this regard."
+> — *Abdul Kalam*

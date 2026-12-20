@@ -3833,3 +3833,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-19)
 > "I run on the road long before I dance under the lights."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-20)
+> "When I am silent, I fall into the place where everything is music."
+> — *Rumi*

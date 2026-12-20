@@ -3849,3 +3849,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-20)
 > "Do not be an arrogant scholar, for scholarship cannot subsist with arrogance."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-20)
+> "Only Two Things Are Infinite, The Universe And Human Stupidity, And I'M Not Sure About The Former."
+> — *Albert Einstein*

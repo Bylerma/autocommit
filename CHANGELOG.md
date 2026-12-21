@@ -2900,3 +2900,6 @@ All notable changes to this project will be documented in this file.
 
 ## [2026-12-21 18:16:49Z] - Auto Log
 - 🛠️ Optimized memory footprint of background runner
+
+## [2026-12-21 18:16:50Z] - Auto Log
+- 🛠️ Fixed race condition in async webhook handler

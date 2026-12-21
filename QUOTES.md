@@ -3865,3 +3865,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-21)
 > "No Man Is Justified In Doing Evil On The Ground Of Expedience."
 > — *Theodore Roosevelt*
+
+### Quote of the Day (2026-12-21)
+> "Let the beauty we love be what we do. There are hundreds of ways to kneel and kiss the ground."
+> — *Rumi*

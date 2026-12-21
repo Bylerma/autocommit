@@ -3861,3 +3861,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-21)
 > "Never Mistake Motion For Action."
 > — *Ernest Hemingway*
+
+### Quote of the Day (2026-12-21)
+> "No Man Is Justified In Doing Evil On The Ground Of Expedience."
+> — *Theodore Roosevelt*

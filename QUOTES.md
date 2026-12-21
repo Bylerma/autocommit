@@ -3857,3 +3857,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-20)
 > "The Bay of Bengal is hit frequently by cyclones. The months of November and May, in particular, are dangerous in this regard."
 > — *Abdul Kalam*
+
+### Quote of the Day (2026-12-21)
+> "Never Mistake Motion For Action."
+> — *Ernest Hemingway*

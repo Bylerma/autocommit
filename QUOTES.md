@@ -3873,3 +3873,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-22)
 > "Give up to grace. The ocean takes care of each wave 'til it gets to shore. You need more help than you know."
 > — *Rumi*
+
+### Quote of the Day (2026-12-22)
+> "Don't engage your heart in grief over the past or you wont be ready for what is coming."
+> — *Ali ibn Abi Talib (R.A)*

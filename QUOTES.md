@@ -3889,3 +3889,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-22)
 > "At Home I Am A Nice Guy: But I Don'T Want The World To Know. Humble People, I'Ve Found, Don'T Get Very Far."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-22)
+> "Avoidance of sin is lighter than the pain of remorse."
+> — *Umar ibn Al-Khattāb (R.A)*

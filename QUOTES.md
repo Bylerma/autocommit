@@ -3877,3 +3877,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-22)
 > "Don't engage your heart in grief over the past or you wont be ready for what is coming."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-22)
+> "Your Successes And Happiness Are Forgiven You Only If You Generously Consent To Share Them."
+> — *Albert Camus*

@@ -3885,3 +3885,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-22)
 > "That's how you came here, like a star without a name. Move across the night sky with those anonymous lights."
 > — *Rumi*
+
+### Quote of the Day (2026-12-22)
+> "At Home I Am A Nice Guy: But I Don'T Want The World To Know. Humble People, I'Ve Found, Don'T Get Very Far."
+> — *Muhammad Ali*

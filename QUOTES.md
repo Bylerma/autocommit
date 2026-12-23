@@ -3897,3 +3897,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-23)
 > "A Subject For A Great Poet Would Be God'S Boredom After The Seventh Day Of Creation."
 > — *Friedrich Nietzsche*
+
+### Quote of the Day (2026-12-23)
+> "Anger Is An Acid That Can Do More Harm To The Vessel In Which It Is Stored Than To Anything On Which It Is Poured."
+> — *Mark Twain*

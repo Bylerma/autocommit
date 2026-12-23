@@ -3909,3 +3909,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-23)
 > "To Be Happy We Must Not Be Too Concerned With Others."
 > — *Albert Camus*
+
+### Quote of the Day (2026-12-23)
+> "I Don'T Know The Key To Success, But The Key To Failure Is Trying To Please Everybody."
+> — *Bill Cosby*

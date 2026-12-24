@@ -2951,3 +2951,6 @@ All notable changes to this project will be documented in this file.
 
 ## [2026-12-24 15:57:55Z] - Auto Log
 - 🔒 Updated local documentation manifest
+
+## [2026-12-24 15:57:57Z] - Auto Log
+- 🔥 Added test coverage for core auth utilities

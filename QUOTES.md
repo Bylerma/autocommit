@@ -3925,3 +3925,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-24)
 > "Those doing soul work, who want the searing truth more than solace or applause, know each other right away. Those who want something else turn and take a seat in another room. Soul-makers find each other's company."
 > — *Rumi*
+
+### Quote of the Day (2026-12-24)
+> "Thy lot or portion of life is seeking after thee; therefore be at rest from seeking after it."
+> — *Ali ibn Abi Talib (R.A)*

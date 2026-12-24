@@ -3917,3 +3917,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-23)
 > "I don't count my situps. I only start counting once it starts hurting."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-24)
+> "A man's behavior is the index of the man, and his discourse is the index of his understanding."
+> — *Ali ibn Abi Talib (R.A)*

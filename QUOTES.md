@@ -3921,3 +3921,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-24)
 > "A man's behavior is the index of the man, and his discourse is the index of his understanding."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-24)
+> "Those doing soul work, who want the searing truth more than solace or applause, know each other right away. Those who want something else turn and take a seat in another room. Soul-makers find each other's company."
+> — *Rumi*

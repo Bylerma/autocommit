@@ -3929,3 +3929,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-24)
 > "Thy lot or portion of life is seeking after thee; therefore be at rest from seeking after it."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-24)
+> "Patience is the healthiest ingredient of our life."
+> — *Umar ibn Al-Khattāb (R.A)*

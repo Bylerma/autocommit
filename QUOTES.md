@@ -3945,3 +3945,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-25)
 > "A man who views the world the same at fifty as he did at twenty has wasted thirty years of his life."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-25)
+> "I'm so fast that last night I turned off the light switch in my hotel room and was in bed before the room was dark."
+> — *Muhammad Ali*

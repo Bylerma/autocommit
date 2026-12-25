@@ -3961,3 +3961,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-25)
 > "Always consider your intellect to be lacking; otherwise too much faith in it surely leads to error."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-25)
+> "Do You Think God Gets Stoned? I Think So... Look At The Platypus."
+> — *Robin Williams*

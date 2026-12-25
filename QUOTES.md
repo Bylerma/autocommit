@@ -3949,3 +3949,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-25)
 > "I'm so fast that last night I turned off the light switch in my hotel room and was in bed before the room was dark."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-25)
+> "Darkness Cannot Drive Out Darkness; Only Light Can Do That. Hate Cannot Drive Out Hate; Only Love Can Do That."
+> — *Martin Luther King  Jr.*

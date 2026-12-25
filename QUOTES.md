@@ -3957,3 +3957,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-25)
 > "If patience and gratitude had been she camels, it would have mattered little on which I rode."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-25)
+> "Always consider your intellect to be lacking; otherwise too much faith in it surely leads to error."
+> — *Ali ibn Abi Talib (R.A)*

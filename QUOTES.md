@@ -3953,3 +3953,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-25)
 > "Darkness Cannot Drive Out Darkness; Only Light Can Do That. Hate Cannot Drive Out Hate; Only Love Can Do That."
 > — *Martin Luther King  Jr.*
+
+### Quote of the Day (2026-12-25)
+> "If patience and gratitude had been she camels, it would have mattered little on which I rode."
+> — *Umar ibn Al-Khattāb (R.A)*

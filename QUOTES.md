@@ -3941,3 +3941,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-24)
 > "Be patient; patience is a pillar of faith."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-25)
+> "A man who views the world the same at fifty as he did at twenty has wasted thirty years of his life."
+> — *Muhammad Ali*

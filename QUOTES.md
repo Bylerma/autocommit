@@ -3969,3 +3969,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-26)
 > "Do not deceive or be faithless even with your enemy."
 > — *Abu Bakr (R.A)*
+
+### Quote of the Day (2026-12-26)
+> "Love is the bridge between you and everything."
+> — *Rumi*

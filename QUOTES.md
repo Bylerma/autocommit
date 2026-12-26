@@ -3965,3 +3965,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-25)
 > "Do You Think God Gets Stoned? I Think So... Look At The Platypus."
 > — *Robin Williams*
+
+### Quote of the Day (2026-12-26)
+> "Do not deceive or be faithless even with your enemy."
+> — *Abu Bakr (R.A)*

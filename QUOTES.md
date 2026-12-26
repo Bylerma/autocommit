@@ -3985,3 +3985,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-26)
 > "Why Do They Call It Rush Hour When Nothing Moves?"
 > — *Robin Williams*
+
+### Quote of the Day (2026-12-26)
+> "We are the mirror - As well as the face in it."
+> — *Rumi*

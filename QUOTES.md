@@ -3977,3 +3977,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-26)
 > "I Say That The Most Liberating Thing About Beauty Is Realizing That You Are The Beholder."
 > — *Salma Hayek*
+
+### Quote of the Day (2026-12-26)
+> "The youth need to be enabled to become job generators from job seekers."
+> — *Abdul Kalam*

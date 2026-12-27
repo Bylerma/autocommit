@@ -4001,3 +4001,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-27)
 > "There's nothing stressful about turning 50 except people reminding you about it."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-27)
+> "All Truth Is Simple... Is That Not Doubly A Lie?"
+> — *Friedrich Nietzsche*

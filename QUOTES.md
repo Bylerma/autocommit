@@ -3993,3 +3993,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-27)
 > "There is a field beyond all notions of right and wrong. Come, meet me there."
 > — *Rumi*
+
+### Quote of the Day (2026-12-27)
+> "If You Go On With This Nuclear Arms Race, All You Are Going To Do Is Make The Rubble Bounce."
+> — *Winston Churchill*

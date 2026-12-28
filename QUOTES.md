@@ -4033,3 +4033,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-28)
 > "The Cautious Seldom Err."
 > — *Confucius*
+
+### Quote of the Day (2026-12-28)
+> "Words Are Only Painted Fire; A Look Is The Fire Itself."
+> — *Mark Twain*

@@ -4029,3 +4029,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-28)
 > "Be Brave. Take Risks. Nothing Can Substitute Experience."
 > — *Paulo Coelho*
+
+### Quote of the Day (2026-12-28)
+> "The Cautious Seldom Err."
+> — *Confucius*

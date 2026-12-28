@@ -4013,3 +4013,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-27)
 > "Love Is Blind; Friendship Closes Its Eyes."
 > — *Friedrich Nietzsche*
+
+### Quote of the Day (2026-12-28)
+> "Most People Spend More Time And Energy Going Around Problems Than In Trying To Solve Them."
+> — *Henry Ford*

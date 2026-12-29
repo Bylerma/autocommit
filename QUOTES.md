@@ -4049,3 +4049,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-29)
 > "When you're right, nobody remembers. When you're wrong, nobody forgets."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-29)
+> "The nourishment of body is food, while the nourishment of the soul is feeding others."
+> — *Ali ibn Abi Talib (R.A)*

@@ -4045,3 +4045,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-29)
 > "Money Is The Barometer Of A Society'S Virtue."
 > — *Ayn Rand*
+
+### Quote of the Day (2026-12-29)
+> "When you're right, nobody remembers. When you're wrong, nobody forgets."
+> — *Muhammad Ali*

@@ -4053,3 +4053,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-29)
 > "The nourishment of body is food, while the nourishment of the soul is feeding others."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-29)
+> "There is a King Who is aware of every Mask you put on."
+> — *Rumi*

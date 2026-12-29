@@ -4057,3 +4057,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-29)
 > "There is a King Who is aware of every Mask you put on."
 > — *Rumi*
+
+### Quote of the Day (2026-12-29)
+> "A wise man first thinks and then speaks and a fool speaks first and then thinks."
+> — *Ali ibn Abi Talib (R.A)*

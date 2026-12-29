@@ -4037,3 +4037,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-28)
 > "Words Are Only Painted Fire; A Look Is The Fire Itself."
 > — *Mark Twain*
+
+### Quote of the Day (2026-12-29)
+> "That's how you came here, like a star without a name. Move across the night sky with those anonymous lights."
+> — *Rumi*

@@ -4061,3 +4061,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-29)
 > "A wise man first thinks and then speaks and a fool speaks first and then thinks."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2026-12-30)
+> "Pray, And Let God Worry."
+> — *Martin Luther*

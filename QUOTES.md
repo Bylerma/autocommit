@@ -4077,3 +4077,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-30)
 > "I'm not a handsome guy, but I can give my hand to someone who needs help. Beauty is in the heart, not in the face."
 > — *Abdul Kalam*
+
+### Quote of the Day (2026-12-30)
+> "My toughest fight was with my first wife."
+> — *Muhammad Ali*

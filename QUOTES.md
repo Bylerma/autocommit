@@ -4069,3 +4069,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-30)
 > "Money Has Never Made Man Happy, Nor Will It, There Is Nothing In Its Nature To Produce Happiness. The More Of It One Has The More One Wants."
 > — *Benjamin Franklin*
+
+### Quote of the Day (2026-12-30)
+> "The Service you do for others is the rent you pay for your room here on Earth."
+> — *Muhammad Ali*

@@ -4081,3 +4081,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-30)
 > "My toughest fight was with my first wife."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-30)
+> "Learning Never Exhausts The Mind."
+> — *Leonardo Da Vinci*

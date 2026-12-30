@@ -4073,3 +4073,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-30)
 > "The Service you do for others is the rent you pay for your room here on Earth."
 > — *Muhammad Ali*
+
+### Quote of the Day (2026-12-30)
+> "I'm not a handsome guy, but I can give my hand to someone who needs help. Beauty is in the heart, not in the face."
+> — *Abdul Kalam*

@@ -4105,3 +4105,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-31)
 > "Sometimes the people with the worst past, create the best future."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-31)
+> "When I Do Good, I Feel Good. When I Do Bad, I Feel Bad. That'S My Religion."
+> — *Abraham Lincoln*

@@ -4097,3 +4097,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-31)
 > "Fear him, whom you hate."
 > — *Umar ibn Al-Khattāb (R.A)*
+
+### Quote of the Day (2026-12-31)
+> "Life Doesn'T Run Away From Nobody. Life Runs At People."
+> — *Joe Frazier*

@@ -4101,3 +4101,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-31)
 > "Life Doesn'T Run Away From Nobody. Life Runs At People."
 > — *Joe Frazier*
+
+### Quote of the Day (2026-12-31)
+> "Sometimes the people with the worst past, create the best future."
+> — *Umar ibn Al-Khattāb (R.A)*

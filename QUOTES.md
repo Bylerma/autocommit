@@ -4093,3 +4093,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-31)
 > "Study me as much as you like, you will not know me, for I differ in a hundred ways from what you see me to be. Put yourself behind my eyes and see me as I see myself, for I have chosen to dwell in a place you cannot see."
 > — *Rumi*
+
+### Quote of the Day (2026-12-31)
+> "Fear him, whom you hate."
+> — *Umar ibn Al-Khattāb (R.A)*

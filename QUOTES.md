@@ -4117,3 +4117,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2027-01-01)
 > "You Can Have No Dominion Greater Or Less Than That Over Yourself."
 > — *Leonardo Da Vinci*
+
+### Quote of the Day (2027-01-01)
+> "Indignation Is A Submission Of Our Thoughts, But Not Of Our Desires."
+> — *Bertrand Russell*

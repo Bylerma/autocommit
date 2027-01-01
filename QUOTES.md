@@ -4129,3 +4129,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2027-01-01)
 > "Never Allow Someone To Be Your Priority While Allowing Yourself To Be Their Option."
 > — *Mark Twain*
+
+### Quote of the Day (2027-01-01)
+> "Do not hate what you do not know, for the greater part of knowledge consists of what you do not know."
+> — *Ali ibn Abi Talib (R.A)*

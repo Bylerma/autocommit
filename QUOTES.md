@@ -4125,3 +4125,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2027-01-01)
 > "In the silence of LOVE you will find the Spark of LIFE."
 > — *Rumi*
+
+### Quote of the Day (2027-01-01)
+> "Never Allow Someone To Be Your Priority While Allowing Yourself To Be Their Option."
+> — *Mark Twain*

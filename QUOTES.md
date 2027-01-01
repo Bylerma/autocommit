@@ -4113,3 +4113,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2027-01-01)
 > "Stubbornness destroys good advice."
 > — *Ali ibn Abi Talib (R.A)*
+
+### Quote of the Day (2027-01-01)
+> "You Can Have No Dominion Greater Or Less Than That Over Yourself."
+> — *Leonardo Da Vinci*

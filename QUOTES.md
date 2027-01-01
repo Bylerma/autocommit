@@ -4109,3 +4109,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2026-12-31)
 > "When I Do Good, I Feel Good. When I Do Bad, I Feel Bad. That'S My Religion."
 > — *Abraham Lincoln*
+
+### Quote of the Day (2027-01-01)
+> "Stubbornness destroys good advice."
+> — *Ali ibn Abi Talib (R.A)*

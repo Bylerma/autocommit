@@ -4141,3 +4141,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2027-01-02)
 > "Do not get elated at any victory, for all such victory is subject to the will of God."
 > — *Abu Bakr (R.A)*
+
+### Quote of the Day (2027-01-02)
+> "Let me alone, and go in search of someone else."
+> — *Ali ibn Abi Talib (R.A)*

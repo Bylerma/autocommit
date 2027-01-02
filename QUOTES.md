@@ -4137,3 +4137,7 @@ A collection of motivational quotes updated daily.
 ### Quote of the Day (2027-01-02)
 > "At Twenty Years Of Age The Will Reigns; At Thirty, The Wit; And At Forty, The Judgment."
 > — *Benjamin Franklin*
+
+### Quote of the Day (2027-01-02)
+> "Do not get elated at any victory, for all such victory is subject to the will of God."
+> — *Abu Bakr (R.A)*
